@@ -12,3 +12,5 @@ Post the introductory part, the manual extensively covers the usage, need, requi
 * Results 
 
 A glossary and an appendix for a better understanding of the guide is provided at the end of the document.
+
+
